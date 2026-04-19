@@ -19,8 +19,33 @@
   }
 }
 
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+.maplibregl-canvas { outline: none; }
+
+.maplibregl-popup-content {
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Microsoft JhengHei",
+    "Noto Sans TC", "Segoe UI", sans-serif !important;
+  font-size: 13px !important;
+  line-height: 1.5 !important;
+  color: #111 !important;
+  padding: 10px 12px !important;
+  border-radius: 8px !important;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25) !important;
+}
+.maplibregl-popup-close-button {
+  font-size: 18px !important;
+  padding: 2px 8px !important;
+  color: #555 !important;
 }
